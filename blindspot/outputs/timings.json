@@ -1,0 +1,25 @@
+{
+  "frames": 180,
+  "fps_source": 15.0,
+  "levels": {
+    "AN TOAN": 81,
+    "CANH BAO": 61,
+    "NGUY HIEM": 38
+  },
+  "median_ms": {
+    "s1_motion_ms": 2.44,
+    "s2_yolo_ms": 29.77,
+    "s3_radar_ms": 0.01,
+    "fusion_ms": 0.0,
+    "total_ms": 32.36
+  },
+  "p95_ms": {
+    "s1_motion_ms": 3.12,
+    "s2_yolo_ms": 35.04,
+    "s3_radar_ms": 0.01,
+    "fusion_ms": 0.0,
+    "total_ms": 37.66
+  },
+  "yolo_frames": 180,
+  "wall_s": 12.2
+}
