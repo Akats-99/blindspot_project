@@ -13,6 +13,7 @@
 ```bash
 pip install -r requirements.txt
 python make_demo_video.py                         # video giả lập để thử
+streamlit run app.py                              # GIAO DIỆN WEB (khuyên dùng): xem video + cảnh báo + mô phỏng
 python main_video.py --source outputs/demo.mp4    # ra outputs/result.mp4, timings.json, events.json
 python main_video.py --source 0 --show            # webcam
 python main_sim.py --timings outputs/timings.json # so sánh 3 chính sách chọn server

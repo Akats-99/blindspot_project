@@ -5,3 +5,4 @@ simpy>=4.0
 matplotlib
 pyyaml
 lapx          # cần cho ByteTrack
+streamlit>=1.50
